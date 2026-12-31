@@ -1,0 +1,20 @@
+[
+  {
+    "name": "freeCodeCamp",
+    "description": "Learn to code for free with a community of millions.",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "starred_at": "2025-01-15"
+  },
+  {
+    "name": "TheAlgorithms/Python",
+    "description": "All algorithms implemented in Python.",
+    "url": "https://github.com/TheAlgorithms/Python",
+    "starred_at": "2025-02-08"
+  },
+  {
+    "name": "ohmyzsh",
+    "description": "A community-driven framework for managing your zsh configuration.",
+    "url": "https://github.com/ohmyzsh/ohmyzsh",
+    "starred_at": "2025-03-21"
+  }
+]
